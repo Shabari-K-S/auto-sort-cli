@@ -1,0 +1,23 @@
+# config.toml
+
+# Files to ignore (e.g., partial downloads)
+ignored_extensions = ["crdownload", "part", "tmp", "download"]
+
+# Where to put files that don't match any rule below.
+# If you comment this out, unmatched files will just stay in Downloads.
+fallback_folder = "Others"
+
+[rules]
+"Images" = ["jpg", "jpeg", "png", "gif", "webp", "svg", "bmp", "tiff", "ico"]
+"Documents" = ["pdf", "docx", "doc", "txt", "md", "csv", "xlsx", "pptx", "odt", "epub"]
+"Installers" = ["exe", "msi", "deb", "rpm", "sh", "bat", "pkg", "appimage"]
+"DiscImages" = ["iso", "dmg", "img", "bin", "cue", "vcd", "toast"]
+"Archives" = ["zip", "rar", "7z", "tar", "gz", "bz2", "xz", "tgz"]
+"Torrents" = ["torrent"]
+"Audio" = ["mp3", "wav", "flac", "aac", "ogg", "m4a"]
+"Video" = ["mp4", "mkv", "avi", "mov", "webm", "flv"]
+
+[cleanup]
+# Delete files in these folders older than X days (Optional)
+# "Temp" = 2
+
